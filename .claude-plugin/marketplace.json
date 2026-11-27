@@ -1,0 +1,14 @@
+{
+  "name": "hero-academy-plugins",
+  "description": "Плагины дизайн-системы Hero Academy для Figma (mobile-first)",
+  "owner": {
+    "name": "Lurian-III"
+  },
+  "plugins": [
+    {
+      "name": "hero-academy",
+      "source": "./plugins/hero-academy",
+      "description": "Дизайн-система Hero Academy (mobile-first): правила сборки макетов в Figma, каталог компонентов, токены"
+    }
+  ]
+}
